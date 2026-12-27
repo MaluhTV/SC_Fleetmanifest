@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Star Citizen Wiki (starcitizen.tools)",
-    "updated": "2026-10-19",
+    "updated": "2026-12-27",
     "schemaVersion": 1,
     "info": "Field reference: docs/SHIP-DATABASE.md. After changes run: node tools/validate-ships.mjs --format"
   },
@@ -449,6 +449,21 @@
       "upgradeable": true,
       "fighterClass": "light",
       "image": "images/ships/aurora-mk-ii.jpg"
+    },
+    {
+      "name": "Auxilia",
+      "aliases": ["HM6 Auxilia","Anvil Auxilia"],
+      "size": "Ground vehicle",
+      "length": 17, "beam": 7, "height": 5.5,
+      "crewMin": 1, "crewMax": 1,
+      "scu": 2,
+      "status": "flight-ready",
+      "loops": {"medical": "primary", "ground": "primary", "support": "secondary"},
+      "note": { "de": "Medbett Tier 2 + Fabrikator (Crafting), HM6-Plattform", "en": "Tier 2 medbed + fabricator (crafting), HM6 platform" },
+      "motherships": [],
+      "archetype": "supply",
+      "upgradeable": true,
+      "image": null
     },
     {
       "name": "Avenger Stalker",
@@ -1422,12 +1437,12 @@
       "name": "Galaxy",
       "aliases": [],
       "size": "Large",
-      "length": 110, "beam": 60, "height": 22,
-      "crewMin": 6, "crewMax": 6,
+      "length": 110, "beam": 60, "height": 25,
+      "crewMin": 1, "crewMax": 6,
       "scu": 64,
-      "status": "in-production",
-      "loops": {"cargo": "planned", "medical": "planned", "refining": "planned"},
-      "note": { "de": "Module: Fracht, Medbay oder Raffinerie", "en": "Modules: cargo, medbay or refinery" },
+      "status": "flight-ready",
+      "loops": {"cargo": "primary", "medical": "primary", "refining": "planned"},
+      "note": { "de": "Module: Fracht (+656 SCU), Medbay; Raffinerie-Modul angekündigt", "en": "Modules: cargo (+656 SCU), medbay; refinery module announced" },
       "motherships": [],
       "upgradeable": true,
       "image": "images/ships/galaxy.jpg"
@@ -1751,6 +1766,20 @@
       "image": "images/ships/hurricane.jpg"
     },
     {
+      "name": "Hyūn",
+      "aliases": ["Hyun","Gatac Hyun","Gatac Hyūn"],
+      "size": "S5 Large",
+      "length": 36.8, "beam": 22.6, "height": 31.9,
+      "crewMin": 1, "crewMax": 1,
+      "scu": 32,
+      "status": "flight-ready",
+      "loops": {"mining": "primary", "salvage": "primary", "cargo": "secondary"},
+      "note": { "de": "Bergbau + Bergung in einem Schiff (Solo)", "en": "Mining + salvage in one ship (solo)" },
+      "motherships": [],
+      "upgradeable": true,
+      "image": null
+    },
+    {
       "name": "Idris-M",
       "aliases": [],
       "size": "S6 Capital",
@@ -1928,9 +1957,9 @@
       "length": 119, "beam": 67, "height": 25,
       "crewMin": 1, "crewMax": 2,
       "scu": 400,
-      "status": "in-production",
-      "loops": {"vehicle-transport": "planned", "cargo": "planned"},
-      "note": { "de": "3 Schiffe + 2 Fahrzeuge", "en": "3 ships + 2 vehicles" },
+      "status": "flight-ready",
+      "loops": {"vehicle-transport": "primary", "cargo": "secondary"},
+      "note": { "de": "Leichter Träger: 3 Schiffe + 2 Fahrzeuge", "en": "Light carrier: 3 ships + 2 vehicles" },
       "motherships": [],
       "upgradeable": true,
       "image": "images/ships/liberator.png"
@@ -2008,6 +2037,21 @@
       "image": "images/ships/mantis.jpg"
     },
     {
+      "name": "Marauder",
+      "aliases": ["Drake Marauder"],
+      "size": "S2 Small",
+      "length": 20, "beam": 19, "height": 6,
+      "crewMin": 1, "crewMax": 1,
+      "scu": 0,
+      "status": "flight-ready",
+      "loops": {"fighter": "primary"},
+      "note": { "de": "Mittlerer Jäger mit Abfangjäger-Abstimmung (Hit-and-Run)", "en": "Medium fighter with interceptor tuning (hit and run)" },
+      "motherships": [],
+      "upgradeable": true,
+      "fighterClass": "medium",
+      "image": null
+    },
+    {
       "name": "MDC",
       "aliases": [],
       "size": "Ground vehicle",
@@ -2064,6 +2108,21 @@
       "upgradeable": true,
       "fighterClass": "medium",
       "image": "images/ships/meteor.jpg"
+    },
+    {
+      "name": "MFC",
+      "aliases": ["Greycat MFC","Mobile Fabrication Center"],
+      "size": "Ground vehicle",
+      "length": 7.2, "beam": 5.3, "height": 3.9,
+      "crewMin": 1, "crewMax": 1,
+      "scu": 2,
+      "status": "flight-ready",
+      "loops": {"ground": "primary", "support": "secondary"},
+      "note": { "de": "Mobiler Fabrikator (Crafting), MXC-Plattform wie MTC/MDC", "en": "Mobile fabricator (crafting), MXC platform like MTC/MDC" },
+      "motherships": [],
+      "archetype": "supply",
+      "upgradeable": true,
+      "image": null
     },
     {
       "name": "MOLE",
@@ -2978,10 +3037,10 @@
       "scu": 0,
       "status": "flight-ready",
       "loops": {"snub": "primary", "fighter": "secondary"},
-      "note": { "de": "Snub-Fighter der Constellation Mk V", "en": "Snub fighter of the Constellation Mk V" },
+      "note": { "de": "Snub-Fighter der Constellation Mk V, auch einzeln erhältlich", "en": "Snub fighter of the Constellation Mk V, also sold standalone" },
       "motherships": ["Constellation Mk V Centaurus"],
       "archetype": "combat",
-      "upgradeable": false,
+      "upgradeable": true,
       "fighterClass": "snub",
       "image": "https://media.robertsspaceindustries.com/nxwjwdxucmknm/store_small.jpg"
     },

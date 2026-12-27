@@ -1,10 +1,11 @@
 # Changelog
 
-## 2.23.1 – 2026-12-27
-- New ships (all flight-ready): **Drake Marauder** (medium fighter), **Gatac Hyūn** (mining + salvage, 32 SCU; also matches "Hyun"), **Anvil HM6 Auxilia** (ground vehicle with tier 2 medbed and fabricator → medical, support) and **Greycat MFC** (ground vehicle with fabricator → support). 247 ships in total.
+## 2.24.0 – 2026-12-27
+- New gameplay loop **Crafting / Fabrication** (`crafting`, group supply): Greycat MFC primary, Anvil HM6 Auxilia secondary.
+- Images for Marauder, Hyūn, Auxilia and MFC linked from the Star Citizen Wiki (media.starcitizen.tools added to the image sources in the Content Security Policy; nothing is stored).
+- New ships (all flight-ready): **Origin M60** (light fighter, interceptor class), **Drake Marauder** (medium fighter), **Gatac Hyūn** (mining + salvage, 32 SCU; also matches "Hyun"), **Anvil HM6 Auxilia** (ground vehicle with tier 2 medbed and fabricator → medical, crafting) and **Greycat MFC** (ground vehicle with fabricator → crafting). 248 ships in total.
 - Now flight-ready: **RSI Galaxy** (cargo and medical module available as primary roles, refinery module still announced; height 25 m, crew 1–6) and **Anvil Liberator** (light carrier: vehicle transport primary, cargo secondary).
 - RSI Skylark: now also sold standalone (upgradeable).
-- Images of the new ships come from the RSI ship matrix with the next release build (tools/build-release).
 
 ## 2.23.0 – 2026-10-20
 - Interdiction / EW: Guardian QI and Avenger Warlock now primary (fighter secondary), Hawk secondary, Zeus Mk II MR announced. New: **Scorpius Antares** (EMP, quantum dampener, distortion) – before only an alias of the Scorpius.

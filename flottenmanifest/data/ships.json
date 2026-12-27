@@ -458,12 +458,12 @@
       "crewMin": 1, "crewMax": 1,
       "scu": 2,
       "status": "flight-ready",
-      "loops": {"medical": "primary", "ground": "primary", "support": "secondary"},
-      "note": { "de": "Medbett Tier 2 + Fabrikator (Crafting), HM6-Plattform", "en": "Tier 2 medbed + fabricator (crafting), HM6 platform" },
+      "loops": {"medical": "primary", "ground": "primary", "crafting": "secondary"},
+      "note": { "de": "Medbett Tier 2 + Fabrikator, HM6-Plattform", "en": "Tier 2 medbed + fabricator, HM6 platform" },
       "motherships": [],
       "archetype": "supply",
       "upgradeable": true,
-      "image": null
+      "image": "https://media.starcitizen.tools/f/ff/Anvil_Auxilia_on_Nyx_I.png?rqoum"
     },
     {
       "name": "Avenger Stalker",
@@ -1777,7 +1777,7 @@
       "note": { "de": "Bergbau + Bergung in einem Schiff (Solo)", "en": "Mining + salvage in one ship (solo)" },
       "motherships": [],
       "upgradeable": true,
-      "image": null
+      "image": "https://media.starcitizen.tools/4/47/Gatac_hyun.webp?b06fr"
     },
     {
       "name": "Idris-M",
@@ -2007,6 +2007,21 @@
       "image": "images/ships/m50.png"
     },
     {
+      "name": "M60",
+      "aliases": ["Origin M60","M60/B Stratoracer"],
+      "size": "S1 Small",
+      "length": 11.75, "beam": 10.65, "height": 2.2,
+      "crewMin": 1, "crewMax": 1,
+      "scu": 0,
+      "status": "flight-ready",
+      "loops": {"fighter": "primary"},
+      "note": { "de": "Leichter Jäger mit Abfangjäger-Abstimmung, verzerrungsresistente Panzerung", "en": "Light fighter with interceptor tuning, distortion-resistant armour" },
+      "motherships": [],
+      "upgradeable": true,
+      "fighterClass": "interceptor",
+      "image": null
+    },
+    {
       "name": "M80",
       "aliases": [],
       "size": "S2 Small",
@@ -2049,7 +2064,7 @@
       "motherships": [],
       "upgradeable": true,
       "fighterClass": "medium",
-      "image": null
+      "image": "https://media.starcitizen.tools/4/44/Drake_Marauder_fly-by.webp?h654c"
     },
     {
       "name": "MDC",
@@ -2117,12 +2132,12 @@
       "crewMin": 1, "crewMax": 1,
       "scu": 2,
       "status": "flight-ready",
-      "loops": {"ground": "primary", "support": "secondary"},
-      "note": { "de": "Mobiler Fabrikator (Crafting), MXC-Plattform wie MTC/MDC", "en": "Mobile fabricator (crafting), MXC platform like MTC/MDC" },
+      "loops": {"crafting": "primary", "ground": "primary"},
+      "note": { "de": "Mobiler Fabrikator, MXC-Plattform wie MTC/MDC", "en": "Mobile fabricator, MXC platform like MTC/MDC" },
       "motherships": [],
       "archetype": "supply",
       "upgradeable": true,
-      "image": null
+      "image": "https://media.starcitizen.tools/1/1c/MFC.png?3pevz"
     },
     {
       "name": "MOLE",

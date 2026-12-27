@@ -134,7 +134,7 @@ Options for `fetch-ship-images.mjs`:
 
 How it works:
 - The links come from the RSI ship matrix (`store_small`, about 350×200 px). Names are matched like a hangar import.
-- An https URL you put into `image` by hand wins over the ship matrix. Use this for ships the ship matrix does not list: copy the image address from the RSI page (`media.robertsspaceindustries.com` or `robertsspaceindustries.com` – the Content Security Policy allows only these two hosts).
+- An https URL you put into `image` by hand wins over the ship matrix. Use this for ships the ship matrix does not list: copy the image address from the RSI page (`media.robertsspaceindustries.com` or `robertsspaceindustries.com`). If RSI has no picture yet, a file link from the Star Citizen Wiki (`media.starcitizen.tools`) works too – the Content Security Policy allows only these three hosts. Replace it with the RSI link once RSI publishes one..
 - Links from the last run are kept when the ship matrix cannot be loaded or no longer lists a ship, so a failed download never empties `image-urls.json`.
 - At the end the script lists failed downloads, ship-matrix entries missing from `ships.json` and ships that are still without an image.
 

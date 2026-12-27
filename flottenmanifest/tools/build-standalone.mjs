@@ -104,7 +104,7 @@ const scriptHashes = [...html.matchAll(/<script(?: type="module")?>([\s\S]*?)<\/
 const styleHashes = [...html.matchAll(/<style>([\s\S]*?)<\/style>/g)].map((m) => hash(m[1]));
 const csp = [
   "default-src 'none'", `script-src ${scriptHashes.join(" ")}`, `style-src ${styleHashes.join(" ")}`,
-  "img-src data: https://media.robertsspaceindustries.com https://robertsspaceindustries.com", "font-src data:", "connect-src 'none'",
+  "img-src data: https://media.robertsspaceindustries.com https://robertsspaceindustries.com https://media.starcitizen.tools", "font-src data:", "connect-src 'none'",
   "object-src 'none'", "base-uri 'none'", "form-action 'none'",
 ].join("; ");
 const cspTag = /<meta http-equiv="Content-Security-Policy" content="[^"]*">/;

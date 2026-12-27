@@ -16,6 +16,7 @@
     { "id": "refuel",            "de": "Tanken (Refuel)",               "en": "Refuelling",                  "group": "supply" },
     { "id": "support",           "de": "Reparatur / Munition",          "en": "Repair / Rearm",              "group": "supply" },
     { "id": "medical",           "de": "Medizin / Rettung",             "en": "Medical / Rescue",            "group": "supply" },
+    { "id": "crafting",          "de": "Crafting / Fertigung",          "en": "Crafting / Fabrication",      "group": "supply" },
     { "id": "exploration",       "de": "Exploration",                   "en": "Exploration",                 "group": "explore" },
     { "id": "recon",             "de": "Aufklärung / Datenkurier",      "en": "Recon / Data running",        "group": "explore" },
     { "id": "passenger",         "de": "Passagiere",                    "en": "Passenger transport",         "group": "explore" },

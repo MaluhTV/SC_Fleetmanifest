@@ -1,7 +1,7 @@
 # Changelog
 
 ## 2.24.0 – 2026-12-27
-- New gameplay loop **Crafting / Fabrication** (`crafting`, group supply): Greycat MFC primary, Anvil HM6 Auxilia secondary.
+- New gameplay loop **Crafting / Fabrication** (`crafting`, group supply): Greycat MFC primary; secondary for the ships with a working fabricator since Alpha 5.0: Anvil HM6 Auxilia, Drake Clipper, Anvil Carrack, Drake Ironclad Assault. Announced for the Pioneer (onboard fabrication plant).
 - Images for M60, Marauder, Hyūn, Auxilia and MFC linked from the Star Citizen Wiki (media.starcitizen.tools added to the image sources in the Content Security Policy; nothing is stored).
 - New ships (all flight-ready): **Origin M60** (light fighter, interceptor class), **Drake Marauder** (medium fighter), **Gatac Hyūn** (mining + salvage, 32 SCU; also matches "Hyun"), **Anvil HM6 Auxilia** (ground vehicle with tier 2 medbed and fabricator → medical, crafting) and **Greycat MFC** (ground vehicle with fabricator → crafting). 248 ships in total.
 - Now flight-ready: **RSI Galaxy** (cargo and medical module available as primary roles, refinery module still announced; height 25 m, crew 1–6) and **Anvil Liberator** (light carrier: vehicle transport primary, cargo secondary).
